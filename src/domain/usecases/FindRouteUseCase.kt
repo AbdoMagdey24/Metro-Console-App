@@ -1,8 +1,7 @@
-package domain.usecase
+package domain.usecases
 
 import domain.MetroRepository
 import domain.model.*
-import domain.usecases.*
 
 class FindRouteUseCase(
     private val repo: MetroRepository,

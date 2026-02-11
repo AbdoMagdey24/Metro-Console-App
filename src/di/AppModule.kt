@@ -2,7 +2,6 @@ package di
 
 import data.datasource.MetroJsonDataSource
 import data.repo.MetroRepositoryImpl
-import domain.usecase.FindRouteUseCase
 import domain.usecases.*
 import presentation.ConsoleController
 

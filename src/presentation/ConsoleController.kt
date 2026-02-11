@@ -1,7 +1,7 @@
 package presentation
 
 import domain.model.RouteResult
-import domain.usecase.FindRouteUseCase
+import domain.usecases.FindRouteUseCase
 import domain.usecases.GetDirectionUseCase
 
 class ConsoleController(
