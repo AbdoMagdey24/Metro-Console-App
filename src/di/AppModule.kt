@@ -1,6 +1,6 @@
 package di
 
-import data.datasource.MetroJsonDataSource
+import data.datasource.MetroApiDataSource
 import data.repo.MetroRepositoryImpl
 import domain.usecases.*
 import presentation.ConsoleController
@@ -9,10 +9,7 @@ object AppModule {
 
     fun provideController(): ConsoleController {
 
-        val dataSource =
-            MetroJsonDataSource(
-                "cairo_metro_structured.json"
-            )
+        val dataSource = MetroApiDataSource()
 
         val repository =
             MetroRepositoryImpl(
